@@ -45,7 +45,7 @@
 ## 5. Seguimiento y colaboración
 
 - **Trello:** [Tablero del proyecto Fichados](https://trello.com/b/6ab3e228bbd12e23368b7581/fichados).
-- **Actividad principal de U5:** [Nombre de la tarjeta principal U5 en Trello](ENLACE_TARJETA_TRELLO). — Consolidación del informe final de calidad, revisión cruzada U5-E03 e integración de evidencias en repositorio.
+- **Actividad principal de U5:** [ACT-133 [U5] E01 · Consolidación del informe final PDF (A–I), integración en main y armado de ZIP](https://trello.com /c/NCit84Xa). — Se consolidaron los apartados A–I en el informe final PDF, se integraron las evidencias en `main` y se preparó el paquete de entrega.
 - **PR individuales U5:** [Gilberto Juárez](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/16) · [Karime Ortiz](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/15) · [Fernanda Pérez](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/13) · [Frida Zamora](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/14).
 - **Rama de integración U5:** [docs/u5-integracion](https://github.com/a241000191-collab/fis-2026-e03-Fichados/tree/docs/u5-integracion).
 - **PR general hacia main:** [Consultar PR del repositorio](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pulls).
