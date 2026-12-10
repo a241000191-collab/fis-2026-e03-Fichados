@@ -24,7 +24,7 @@ El proyecto cuenta con propuesta inicial y acta constitutiva (U1), modelado de p
 
 ## Entregables y archivos editables en `main` (U1–U5)
 
-* **Unidad 1 — Problema, alcance y equipo:** `docs/U1/`
+* **Unidad 1 — Problema, alcance y equipo:** [`docs/U1/`](docs/U1/)
   * Propuesta del proyecto (`U1-E02`) · Acta inicial (`U1-E01`) · Metodología del equipo (`U1-E01`)
 * **Unidad 2 — Modelado de negocio (AS-IS y TO-BE):** `docs/U2/`
   * Modelo de negocio (`U2-E01`) · Análisis individuales (`U2-E02` / `U2-E04`): Frida · Gilberto · Jocelyn · Karime
