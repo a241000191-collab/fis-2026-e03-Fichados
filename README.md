@@ -15,10 +15,10 @@ El proyecto cuenta con propuesta inicial y acta constitutiva (U1), modelado de p
 
 | Estudiante (orden alfabético, apellidos en MAYÚSCULAS) | Rol en Unidad 5 | Rama U5 |
 | :--- | :--- | :--- |
-| **JUÁREZ [Segundo Apellido] Gilberto** | Coordinación | `docs/u5-gilberto-juarez` |
-| **ORTIZ [Segundo Apellido] Karime** | [Completar rol U5] | `docs/u5-karime-ortiz` |
-| **PÉREZ [Segundo Apellido] Fernanda Jocelyn** | [Completar rol U5] | `docs/u5-fernanda-perez` |
-| **ZAMORA [Segundo Apellido] Frida** | [Completar rol U5] | `docs/u5-frida-zamora` |
+| **JUÁREZ Hernandez Gilberto** | Coordinación | ` docs/u5-gilberto-juarez` |
+| **ORTIZ Reyes Karime** | [ Documentacion y QA] | ` docs/u5-karime-ortiz` |
+| **PÉREZ Muñoz Fernanda Jocelyn** | [ Desarrollo] | ` docs/u5-fernanda-perez` |
+| **ZAMORA Quezada Frida** | [Analisis] | ` docs/u5-frida-zamora` |
 
 ---
 
