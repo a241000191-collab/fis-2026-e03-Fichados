@@ -26,16 +26,16 @@ El proyecto cuenta con propuesta inicial y acta constitutiva (U1), modelado de p
 
 * **Unidad 1 — Problema, alcance y equipo:** [`docs/U1/`](docs/U1/)
   * Propuesta del proyecto (`U1-E02`) · Acta inicial (`U1-E01`) · Metodología del equipo (`U1-E01`)
-* **Unidad 2 — Modelado de negocio (AS-IS y TO-BE):** `docs/U2/`
+* **Unidad 2 — Modelado de negocio (AS-IS y TO-BE):** [`docs/U2/`](docs/U2/)
   * Modelo de negocio (`U2-E01`) · Análisis individuales (`U2-E02` / `U2-E04`): Frida · Gilberto · Jocelyn · Karime
-* **Unidad 3 — Requisitos y boceto exploratorio:** `docs/U3/`
+* **Unidad 3 — Requisitos y boceto exploratorio:**  [`docs/U3/`](docs/U3/)
   * Especificación de requisitos · Aportes individuales `.md` (`docs/U3/aportes/`)
   * Prototipo exploratorio (`docs/U3/prototipo/`): Capturas de pantallas del sistema Fichados
-* **Unidad 4 — Modelo de análisis UML:** `docs/U4/`
+* **Unidad 4 — Modelo de análisis UML:** [`docs/U4/`](docs/U4/)
   * Modelo de análisis integrado (`U4-E01`) · Escenarios individuales (`U4-E02`): Fernanda · Frida · Gilberto · Karime
   * Editables `.drawio` del equipo (`docs/U4/modelos/`): Casos de uso · Clases · Dominio · Secuencia
   * Editables `.drawio` individuales (`docs/U4/modelos/individuales/`)
-* **Unidad 5 — Calidad, riesgos y continuidad:** `docs/U5/`
+* **Unidad 5 — Calidad, riesgos y continuidad:**  [`docs/U5/`](docs/U5/)
   * Informe Final U5 integrado (`U5-E01`, con análisis individuales `U5-E02` en Apartado G y bitácoras `U5-E04` en Apartado H)
   * Aportes individuales `.docx` (`docs/U5/aportes/`): Fernanda · Frida · Gilberto · Karime
   * Evidencias de revisión cruzada (`docs/U5/evidencias/`): Cédulas `U5-E03` (Fichados $\leftrightarrow$ RE: Biblioteca / Riego sin regarla)
