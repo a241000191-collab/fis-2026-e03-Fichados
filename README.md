@@ -46,6 +46,6 @@ El proyecto cuenta con propuesta inicial y acta constitutiva (U1), modelado de p
 ---
 
 ## Seguimiento
-* **Tablero Trello:** [Pegar enlace de tu tablero Trello]
+* **Tablero Trello:** https://trello.com/invite/b/6ab3e228bbd12e23368b7581/ATTI75d1431c448c370643e1b4cf1586f224F44B989E/fichados
 * **Historial completo de Pull Requests integrados:** https://github.com/a241000191-collab/fis-2026-e03-Fichados/pulls?q=is%3Apr+is%3Aclosed
 * **Classroom:** https://classroom.google.com/u/2/c/ODc1NzMxODg4OTkw?hl=es
