@@ -39,7 +39,6 @@ El proyecto cuenta con propuesta inicial y acta constitutiva (U1), modelado de p
   * Informe Final U5 integrado (`U5-E01`, con análisis individuales `U5-E02` en Apartado G y bitácoras `U5-E04` en Apartado H)
   * Aportes individuales `.docx` (`docs/U5/aportes/`): Fernanda · Frida · Gilberto · Karime
   * Evidencias de revisión cruzada (`docs/U5/evidencias/`): Cédulas `U5-E03` (Fichados $\leftrightarrow$ RE: Biblioteca / Riego sin regarla)
-  * *Nota:* En la Unidad 5 los análisis individuales (`U5-E02`) y bitácoras (`U5-E04`) se integran dentro del informe único en los Apartados G y H, por lo que no se crean archivos separados en `gestion/bitacoras/U5/`.
 * **Gestión (Acuerdos y bitácoras U1–U4):** `gestion/`
   * Acuerdos de trabajo (`gestion/acuerdos/EQ05_Acuerdos_Trabajo.pdf`) · Bitácoras U1–U4 (`gestion/bitacoras/U1/` a `U4/`)
 
