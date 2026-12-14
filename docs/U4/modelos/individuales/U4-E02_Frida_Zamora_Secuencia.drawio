@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Dominio" id="dominio-u4e01">
+    <mxGraphModel dx="1843" dy="1074" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="re1ofldr9OIG18x_VAtS-1" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=60;fontSize=14;fontStyle=1;" value="Tutor académico" vertex="1">
+          <mxGeometry height="700" width="40" x="724.4602690197175" y="416.95238095238096" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=40;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=0;" value=":PanelSeguimiento" vertex="1">
+          <mxGeometry height="700" width="250" x="984.4602690197175" y="416.95238095238096" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=40;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=0;" value=":Alerta" vertex="1">
+          <mxGeometry height="700" width="250" x="1364.4602690197175" y="416.95238095238096" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-4" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=block;endFill=1;endSize=8;" value="verExpediente(a)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="744.4602690197175" y="556.952380952381" as="sourcePoint" />
+            <mxPoint x="1109.4602690197175" y="556.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-5" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=block;endFill=1;endSize=8;" value="obtenerIndicadores()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1109.4602690197175" y="611.952380952381" as="sourcePoint" />
+            <mxPoint x="1489.4602690197175" y="611.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-6" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=open;endSize=8;dashed=1;" value="lista de indicadores">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1489.4602690197175" y="656.952380952381" as="sourcePoint" />
+            <mxPoint x="1109.4602690197175" y="656.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-7" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=75;height=26;fontSize=14;fontStyle=1;fillColor=none;swimlaneFillColor=none;" value="alt" vertex="1">
+          <mxGeometry height="400" width="1145" x="624.4602690197175" y="686.952380952381" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-8" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[la lista tiene indicadores]" vertex="1">
+          <mxGeometry height="26" width="300" x="709.4602690197175" y="686.952380952381" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=open;endSize=8;dashed=1;" value="informar: diagnóstico con los indicadores de la alerta">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1109.4602690197175" y="806.952380952381" as="sourcePoint" />
+            <mxPoint x="744.4602690197175" y="806.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-10" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=none;dashed=1;strokeColor=#666666;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="624.4602690197175" y="901.952380952381" as="sourcePoint" />
+            <mxPoint x="1769.4602690197175" y="901.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-11" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="[la lista está vacía]" vertex="1">
+          <mxGeometry height="26" width="300" x="634.4602690197175" y="906.952380952381" as="geometry" />
+        </mxCell>
+        <mxCell id="re1ofldr9OIG18x_VAtS-12" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=13;fontFamily=Helvetica;endArrow=open;endSize=8;dashed=1;" value="avisar: detalle de indicadores no disponible">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1109.4602690197175" y="1011.952380952381" as="sourcePoint" />
+            <mxPoint x="744.4602690197175" y="1011.952380952381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
