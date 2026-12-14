@@ -29,8 +29,8 @@
 | U1 | Definición del problema, acta constitutiva y metodología de trabajo del equipo | [Evidencias U1](docs/U1/) |
 | U2 | Modelado de procesos actuales (AS-IS) y propuestos (TO-BE) de seguimiento académico | [Evidencias U2](docs/U2/) |
 | U3 | Especificación de requisitos verificables y boceto exploratorio de pantallas | [Evidencias U3](docs/U3/) |
-| U4 | Modelo de análisis UML integrado (casos de uso, dominio, clases y secuencia) | [Informe U4](docs/U4/) |
-| U5 | Plan de calidad, revisión cruzada, análisis individual y plan de continuidad | [Informe U5](docs/U5/) |
+| U4 | Modelo de análisis UML integrado (casos de uso, dominio, clases y secuencia) | [Informe U4](docs/U4/U4-E01_Sistema%20Inteligente%20de%20Gesti%C3%B3n%20Estudiantil%20y%20Riesgo%20Acad%C3%A9mico_ModeloAnalisis.pdf) |
+| U5 | Plan de calidad, revisión cruzada, análisis individual y plan de continuidad | [Evidencias U5](docs/U5/) |
 
 ## 4. Originales y editables
 
