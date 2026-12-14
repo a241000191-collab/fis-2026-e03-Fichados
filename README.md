@@ -15,12 +15,12 @@
 
 | Nombre y apellido | U1 | U2 | U3 | U4 | U5 |
 |---|---|---|---|---|---|
-| Gilberto Juárez Hernández | [Rol U1] | [Rol U2] | [Rol U3] | [Rol U4] | Coordinación |
-| Karime Ortiz Reyes | [Rol U1] | [Rol U2] | [Rol U3] | [Rol U4] | Documentación y QA |
-| Fernanda Jocelyn Pérez Muñoz | [Rol U1] | [Rol U2] | [Rol U3] | [Rol U4] | Desarrollo |
-| Frida Zamora Quezada | [Rol U1] | [Rol U2] | [Rol U3] | [Rol U4] | Análisis |
+| Gilberto Juárez Hernández | Analisis[Equipo anterior] | Desarrollo | Documentacion | Coordinación | Coordinación |
+| Karime Ortiz Reyes | Desarrollo | Análisis | Coordinación | Documentación y QA | Documentación y QA |
+| Fernanda Jocelyn Pérez Muñoz | Análisis  | Documentación | Desarrollo | Análisis | Desarrollo |
+| Frida Zamora Quezada | coordinación, calidad y documentación | Coordinación | Análisis | Desarrollo | Análisis |
 
-**Cambios de integrantes o proyecto:** Sin cambios; el equipo 05 mantuvo a los cuatro integrantes y el mismo proyecto desde la Unidad 1 hasta la Unidad 5.
+**Cambios de integrantes o proyecto:** Gilberto Juárez Hernández se incorporó al equipo en la Unidad 2 procedente del proyecto *TecConect* (donde participó durante la Unidad 1); el resto de las integrantes (Karime Ortiz, Fernanda Pérez y Frida Zamora) se mantuvo desde la Unidad 1 en *Fichados*.
 
 ## 3. Evidencias finales en `main`
 
@@ -44,7 +44,7 @@
 
 ## 5. Seguimiento y colaboración
 
-- **Trello:** [Tablero del proyecto Fichados](https://trello.com/b/6ab3e228bbd12e23368b7581/fichados).
+- **Trello:** [Tablero del proyecto](https://trello.com/b/6ab3e228bbd12e23368b7581/fichados).
 - **Actividad principal de U5:** [ACT-133 [U5] E01 · Consolidación del informe final PDF (A–I), integración en main y armado de ZIP]( https://trello.com/c/NCit84Xa ). — Se consolidaron los apartados A–I en el informe final PDF, se integraron las evidencias en `main` y se preparó el paquete de entrega.
 - **PR individuales U5:** [Gilberto Juárez](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/16) · [Karime Ortiz](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/15) · [Fernanda Pérez](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/13) · [Frida Zamora](https://github.com/a241000191-collab/fis-2026-e03-Fichados/pull/14).
 - **Rama de integración U5:** [docs/u5-integracion](https://github.com/a241000191-collab/fis-2026-e03-Fichados/tree/docs/u5-integracion).
